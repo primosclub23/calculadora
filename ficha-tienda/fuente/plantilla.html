@@ -55,7 +55,7 @@ document.documentElement.style.setProperty('--h', H + 'px');
 
 const icon = '../../icons/icon128.png';
 const T = {
-  '1': { k:'Calculadora', h:'Tu calculadora,<br><em>a un clic</em>.', s:'Ábrela desde la barra de Chrome sin salir de la página en la que estás.', chips:['<b>Alt+Shift+C</b> para abrirla'] },
+  '1': { k:'Calculadora Retro', h:'Tu calculadora,<br><em>a un clic</em>.', s:'Ábrela desde la barra de Chrome sin salir de la página en la que estás.', chips:['<b>Alt+Shift+C</b> para abrirla'] },
   '2': { k:'Historial', h:'Recupera cualquier<br><em>resultado</em>.', s:'Tus últimas 30 operaciones en un rollo de papel. Toca una línea para volver a usarla.', chips:['Tecla <b>H</b>'] },
   '3': { k:'Sonido', h:'Teclas que<br><em>suenan bien</em>.', s:'Elige entre 4 sonidos o silencio.', chips:['Clásico','Mecánico','Suave','8-bit','Silencio'] },
   '4': { k:'Teclado', h:'Calcula sin<br><em>tocar el ratón</em>.', s:'Escribe las operaciones con el teclado del ordenador.', chips:['<b>0–9</b> + − × ÷','<b>Enter</b> =','<b>Esc</b> borrar','<b>%</b>','<b>⌫</b>'] },
@@ -85,12 +85,12 @@ if (shot === 'tile') {           // 440x280
   document.documentElement.style.setProperty('--u', '0.62');
   root.innerHTML = `<div class="copy" style="left:28px;top:56px;width:230px">
      <div class="kicker"><img src="${icon}">Extensión</div>
-     <h1 style="font-size:40px">Calcu&shy;ladora<br><em>retro</em></h1></div>`;
+     <h1 style="font-size:40px">Calcu&shy;ladora<br><em>Retro</em></h1></div>`;
   root.appendChild(stage(268, 22, 0.6, false));
 } else if (shot === 'marquee') { // 1400x560
   document.documentElement.style.setProperty('--u', '1');
   root.innerHTML = `<div class="copy" style="left:110px;top:130px;width:780px">
-     <div class="kicker"><img src="${icon}">Calculadora</div>
+     <div class="kicker"><img src="${icon}">Calculadora Retro</div>
      <h1 style="font-size:72px">Calcula al momento,<br><em>sin salir de la web</em>.</h1>
      <p class="sub">Historial, sonidos de teclas y atajos de teclado.</p></div>`;
   root.appendChild(stage(910, 0, 1.25, true)); // se corta abajo a propósito

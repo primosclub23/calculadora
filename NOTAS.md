@@ -1,4 +1,4 @@
-# Calculadora — notas técnicas
+# Calculadora Retro — notas técnicas
 
 Extensión de Chrome (Manifest V3). Sin permisos especiales y sin código remoto.
 

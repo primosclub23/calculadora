@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Calculadora",
+  "name": "Calculadora Retro",
   "version": "1.0.0",
-  "description": "Calculadora retro siempre a un clic: historial de operaciones, 4 sonidos de teclas, atajos de teclado y copia del resultado.",
+  "description": "Calculadora de bolsillo clásica a un clic: historial de operaciones, 4 sonidos de teclas, atajos de teclado y copia del resultado.",
   "icons": {
     "16": "icons/icon16.png",
     "32": "icons/icon32.png",
@@ -11,7 +11,7 @@
   },
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Calculadora",
+    "default_title": "Calculadora Retro",
     "default_icon": {
       "16": "icons/icon16.png",
       "32": "icons/icon32.png"

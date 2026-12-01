@@ -1,4 +1,4 @@
-# Ficha de la Chrome Web Store — Calculadora
+# Ficha de la Chrome Web Store — Calculadora Retro
 
 Textos listos para copiar y pegar en el panel del desarrollador
 (https://chrome.google.com/webstore/devconsole).
@@ -6,12 +6,12 @@ Textos listos para copiar y pegar en el panel del desarrollador
 ---
 
 ## Nombre
-Calculadora
+Calculadora Retro
 
 ## Resumen (máx. 132 caracteres) — ya está en `manifest.json` → `description`
-Calculadora retro siempre a un clic: historial de operaciones, 4 sonidos de teclas, atajos de teclado y copia del resultado.
+Calculadora de bolsillo clásica a un clic: historial de operaciones, 4 sonidos de teclas, atajos de teclado y copia del resultado.
 
-*(124 caracteres)*
+*(130 caracteres)*
 
 ## Categoría
 Herramientas
@@ -21,7 +21,7 @@ Español
 
 ## Descripción
 
-Calculadora es una calculadora rápida y bonita que vive en la barra de Chrome. Ábrela con un clic (o con Alt+Shift+C), haz la cuenta y sigue con lo que estabas haciendo, sin abrir pestañas nuevas ni buscar «calculadora» en Google.
+Calculadora Retro es una calculadora rápida y bonita que vive en la barra de Chrome. Ábrela con un clic (o con Alt+Shift+C), haz la cuenta y sigue con lo que estabas haciendo, sin abrir pestañas nuevas ni buscar «calculadora» en Google.
 
 Tiene el aspecto de una calculadora de bolsillo clásica: pantalla ámbar que brilla, teclas con relieve y un rollo de papel para el historial.
 
