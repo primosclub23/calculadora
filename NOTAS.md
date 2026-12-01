@@ -4,7 +4,7 @@ Extensión de Chrome (Manifest V3). Sin permisos especiales y sin código remoto
 
 ## Archivos
 - `manifest.json` — configuración de la extensión. Popup = `popup.html`. Service worker = `background.js`. Atajo para abrirla: `Alt+Shift+C` (Mac: `Ctrl+Shift+C`).
-- `popup.html` — estructura: cabecera (marca, "placa solar" decorativa, botones de historial y sonido), pantalla, 19 teclas y el panel de historial (`.tape`) encima de las teclas. La marca "CALCULADORA·66" es un enlace a `iconos.html` (para ver el icono desde la vista previa).
+- `popup.html` — estructura: cabecera (marca, "placa solar" decorativa, botones de historial y sonido), pantalla, 20 teclas (la última fila es 0 , ⌫ =) y el panel de historial (`.tape`) encima de las teclas. La marca "CALCULADORA·66" es un enlace a `iconos.html` (para ver el icono desde la vista previa).
 - `popup.css` — estilo retro premium: cuerpo oscuro, pantalla ámbar con brillo, líneas de escaneo y reflejo, teclas con relieve. El historial es un "rollo de papel" color crema que se despliega sobre las teclas (clip-path animado).
 - `popup.js` — lógica de la calculadora, sonidos, historial y teclado.
 - `icon-draw.js` — dibuja el icono en canvas (`self.drawCalcIcon(ctx, size)`). Script clásico (no módulo) para que funcione en el service worker (importScripts) y abriendo iconos.html con doble clic (file://).
@@ -36,8 +36,14 @@ Extensión de Chrome (Manifest V3). Sin permisos especiales y sin código remoto
 - "=" repetido repite la última operación. "200 + 10 %" = 220.
 - Clic en la pantalla o Cmd+C copia el resultado (con coma decimal).
 - Se recuerda el último resultado en localStorage (no necesita permiso "storage").
+- Tecla ⌫ (borrar el último número), en la última fila entre "," y "=". Hace lo mismo que la tecla Retroceso del teclado. No borra nada justo después de "=" ni tras pulsar una operación (como las calculadoras de bolsillo).
 - Teclado: números, + − * / x, Enter/=, Backspace, Esc/C, %, S (sonido), H (historial).
 
+## Chrome Web Store
+- Iconos PNG en `icons/` (16, 32, 48, 128) generados desde icon-draw.js y declarados en el manifest.
+- Textos de la ficha, capturas 1280×800, mosaico 440×280 y marquesina 1400×560 en `ficha-tienda/` (ver ficha-tienda/TEXTOS.md). Se regeneran con `node ficha-tienda/fuente/generar.js` (usa la calculadora real).
+- `./empaquetar.sh` crea el ZIP para subir (solo los archivos de la extensión).
+
 ## Pendiente
-- Subir los PNG (icon16/48/128) a la carpeta icons/ y declararlos en el manifest antes de publicar.
+- Rellenar en el panel el sitio web y la URL de asistencia.
 - Decidir si el enlace de la marca a iconos.html se queda (es discreto) o se quita antes de publicar.

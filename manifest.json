@@ -1,11 +1,21 @@
 {
   "manifest_version": 3,
   "name": "Calculadora",
-  "version": "0.2.0",
-  "description": "Una calculadora retro y elegante, siempre a un clic en tu navegador.",
+  "version": "1.0.0",
+  "description": "Calculadora retro siempre a un clic: historial de operaciones, 4 sonidos de teclas, atajos de teclado y copia del resultado.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Calculadora"
+    "default_title": "Calculadora",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
   },
   "background": {
     "service_worker": "background.js"

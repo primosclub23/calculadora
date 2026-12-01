@@ -486,6 +486,7 @@ function press(btn) {
   else if (action === 'clear') { clear(); kind = 'fn'; }
   else if (action === 'sign') { toggleSign(); kind = 'fn'; }
   else if (action === 'percent') { percent(); kind = 'fn'; }
+  else if (action === 'back') { backspace(); kind = 'fn'; }
   sound.play(kind);
   render();
 }
@@ -552,9 +553,10 @@ document.addEventListener('keydown', (e) => {
 
   if (k === 'Backspace') {
     e.preventDefault();
-    backspace();
-    sound.play('fn');
-    render();
+    if (isTapeOpen()) toggleTape(false);
+    const btn = keysEl.querySelector('[data-action="back"]');
+    visualPress(btn);
+    press(btn);
   } else if (k === 's' || k === 'S') {
     nextSound();
   }

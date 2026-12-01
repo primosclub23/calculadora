@@ -320,11 +320,9 @@ body {
     0 6px 10px rgba(0, 0, 0, 0.4);
 }
 
-.key.wide {
-  grid-column: span 2;
-  text-align: left;
-  padding-left: 20px;
-}
+/* Tecla de borrar el último número (⌫) */
+.key.back { display: grid; place-items: center; color: #e8b77a; }
+.key.back svg { width: 18px; height: 18px; }
 
 /* ---------- Historial: rollo de papel ---------- */
 .tape {
