@@ -4,7 +4,7 @@ Extensión de Chrome (Manifest V3). Sin permisos especiales y sin código remoto
 
 ## Archivos
 - `manifest.json` — configuración de la extensión. Popup = `popup.html`. Service worker = `background.js`. Atajo para abrirla: `Alt+Shift+C` (Mac: `Ctrl+Shift+C`).
-- `popup.html` — estructura: cabecera (marca, "placa solar" decorativa, botones de historial y sonido), pantalla, 20 teclas (la última fila es 0 , ⌫ =) y el panel de historial (`.tape`) encima de las teclas. La marca "CALCULADORA·66" es solo texto (antes enlazaba a iconos.html; se quitó para publicar).
+- `popup.html` — estructura: cabecera (marca, "placa solar" decorativa, botones de historial y sonido), pantalla, 20 teclas (la última fila es 0 , ⌫ =) y el panel de historial (`.tape`) encima de las teclas. La marca "CALCULADORA RETRO" (RETRO en naranja) es solo texto (antes enlazaba a iconos.html; se quitó para publicar).
 - `popup.css` — estilo retro premium: cuerpo oscuro, pantalla ámbar con brillo, líneas de escaneo y reflejo, teclas con relieve. El historial es un "rollo de papel" color crema que se despliega sobre las teclas (clip-path animado).
 - `popup.js` — lógica de la calculadora, sonidos, historial y teclado.
 - `icon-draw.js` — dibuja el icono en canvas (`self.drawCalcIcon(ctx, size)`). Script clásico (no módulo) para que funcione en el service worker (importScripts) y abriendo iconos.html con doble clic (file://).

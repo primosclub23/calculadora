@@ -64,14 +64,14 @@ body {
 .brand {
   font-size: 9px;
   font-weight: 600;
-  letter-spacing: 0.24em;
+  letter-spacing: 0.17em;
   color: #b8a994;
   text-decoration: none;
   border-radius: 6px;
   padding: 4px 2px;
   transition: color 0.2s;
 }
-.brand .model { color: #ff9a3c; letter-spacing: 0.1em; margin-left: 2px; }
+.brand .model { color: #ff9a3c; letter-spacing: 0.17em; }
 
 .solar {
   display: flex;
