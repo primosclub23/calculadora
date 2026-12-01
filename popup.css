@@ -71,8 +71,6 @@ body {
   padding: 4px 2px;
   transition: color 0.2s;
 }
-.brand:hover { color: #e8dccb; }
-.brand:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
 .brand .model { color: #ff9a3c; letter-spacing: 0.1em; margin-left: 2px; }
 
 .solar {

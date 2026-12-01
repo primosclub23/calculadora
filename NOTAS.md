@@ -4,12 +4,12 @@ Extensión de Chrome (Manifest V3). Sin permisos especiales y sin código remoto
 
 ## Archivos
 - `manifest.json` — configuración de la extensión. Popup = `popup.html`. Service worker = `background.js`. Atajo para abrirla: `Alt+Shift+C` (Mac: `Ctrl+Shift+C`).
-- `popup.html` — estructura: cabecera (marca, "placa solar" decorativa, botones de historial y sonido), pantalla, 20 teclas (la última fila es 0 , ⌫ =) y el panel de historial (`.tape`) encima de las teclas. La marca "CALCULADORA·66" es un enlace a `iconos.html` (para ver el icono desde la vista previa).
+- `popup.html` — estructura: cabecera (marca, "placa solar" decorativa, botones de historial y sonido), pantalla, 20 teclas (la última fila es 0 , ⌫ =) y el panel de historial (`.tape`) encima de las teclas. La marca "CALCULADORA·66" es solo texto (antes enlazaba a iconos.html; se quitó para publicar).
 - `popup.css` — estilo retro premium: cuerpo oscuro, pantalla ámbar con brillo, líneas de escaneo y reflejo, teclas con relieve. El historial es un "rollo de papel" color crema que se despliega sobre las teclas (clip-path animado).
 - `popup.js` — lógica de la calculadora, sonidos, historial y teclado.
 - `icon-draw.js` — dibuja el icono en canvas (`self.drawCalcIcon(ctx, size)`). Script clásico (no módulo) para que funcione en el service worker (importScripts) y abriendo iconos.html con doble clic (file://).
 - `background.js` — al instalar/arrancar dibuja el icono a 16 y 32 px con OffscreenCanvas y lo pone con `chrome.action.setIcon` (no necesita permisos).
-- `iconos.html` + `iconos.js` — página de herramienta: vista previa del icono (tamaños y barra de Chrome clara/oscura) y descarga de icon16/48/128.png. Tiene botón "← Volver a la calculadora" (enlace a popup.html).
+- `iconos.html` + `iconos.js` — página de herramienta (no va en el ZIP de la tienda; se abre con doble clic): vista previa del icono (tamaños y barra de Chrome clara/oscura) y descarga de icon16/48/128.png. Tiene botón "← Volver a la calculadora" (enlace a popup.html).
 
 ## Tamaño del popup (versión compacta)
 - Ancho 272 px (antes 380), unos 395 px de alto. Teclas de 42 px, pantalla de 78 px, cifras de 38 px.
@@ -46,4 +46,3 @@ Extensión de Chrome (Manifest V3). Sin permisos especiales y sin código remoto
 
 ## Pendiente
 - Rellenar en el panel el sitio web y la URL de asistencia.
-- Decidir si el enlace de la marca a iconos.html se queda (es discreto) o se quita antes de publicar.
