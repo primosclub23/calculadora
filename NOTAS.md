@@ -42,7 +42,7 @@ Extensión de Chrome (Manifest V3). Sin permisos especiales y sin código remoto
 ## Chrome Web Store
 - Iconos PNG en `icons/` (16, 32, 48, 128) generados desde icon-draw.js y declarados en el manifest.
 - Textos de la ficha, capturas 1280×800, mosaico 440×280 y marquesina 1400×560 en `ficha-tienda/` (ver ficha-tienda/TEXTOS.md). Se regeneran con `node ficha-tienda/fuente/generar.js` (usa la calculadora real).
-- `./empaquetar.sh` crea el ZIP para subir (solo los archivos de la extensión).
+- `./empaquetar.sh` crea el ZIP para subir (solo los archivos de la extensión). El nombre lleva la versión: subir SIEMPRE el ZIP recién creado (la 1.0.0 se publicó con un ZIP antiguo que aún ponía CALCULADORA·66; se corrigió en la 1.0.1).
 
 ## Pendiente
 - Rellenar en el panel el sitio web y la URL de asistencia.
